@@ -2,7 +2,7 @@
 Maze Solver Visualizer Using Search Algorithms
 
 A Tkinter application that visualizes BFS, DFS, and A* search on a grid maze.
-Run with: python maze_solver_visualizer.py
+Run with: python3 maze_solver_visualizer2.py
 """
 
 import heapq
